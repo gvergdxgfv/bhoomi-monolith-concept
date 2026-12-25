@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhoomi Monolith — Residences &amp; Plot Launch (Concept Demo)</title>
+  <meta name="description" content="Ultra-modern dark architectural high-rise and plotted enclave concept website. Features interactive SVG floor-plan explorer, clickable plot availability matrix, construction timeline, and compliance strip." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="concept-banner">
+    <span class="dot" aria-hidden="true"></span>
+    <span><strong>Concept Demo · Fictional Brand</strong> — Dark architectural launch template built for high-rise &amp; township developers</span>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Bhoomi Monolith Home">
+        <span class="brand-glyph" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>BHOOMI</strong>
+          <small>MONOLITH · CONCEPT</small>
+        </span>
+      </a>
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="#architecture">Residences</a>
+        <a href="#floorplans">Floor Plans</a>
+        <a href="#plots">Plot Matrix</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#compliance">Compliance</a>
+        <a href="#inquire" class="btn btn-gold btn-sm">Private Preview</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#architecture">Residences</a>
+      <a href="#floorplans">Floor Plans</a>
+      <a href="#plots">Plot Matrix</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#compliance">Compliance</a>
+      <a href="#inquire" class="btn btn-gold">Book Private Preview</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="./assets/monolith-hero.jpg" alt="Dark architectural luxury high-rise residential tower at blue hour with bronze vertical fins and infinity reflection pool" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-meta-top">
+          <span class="mono-tag">EDITION 01 · TOWER &amp; ENCLAVE CONCEPT</span>
+          <span class="mono-tag muted">SAMPLE CORRIDOR · INDIA</span>
+        </div>
+        <h1>Vertical silence,<br /><em>carved in bronze &amp; glass.</em></h1>
+        <p class="hero-lead">
+          A single-tower residential monolith paired with a gated 12-plot corner enclave. Designed to turn late-night ad clicks into qualified private-preview bookings.
+        </p>
+        <div class="hero-actions">
+          <a href="#floorplans" class="btn btn-gold">Explore Floor Plans</a>
+          <a href="#plots" class="btn btn-outline">Check Plot Matrix</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="hm-item"><strong>32</strong><span>Proposed Storeys</span></div>
+          <div class="hm-item"><strong>64</strong><span>Sky Residences</span></div>
+          <div class="hm-item"><strong>12</strong><span>Gated Corner Plots</span></div>
+          <div class="hm-item"><strong>2029*</strong><span>Concept Target</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asymmetric Architecture Split -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Architectural Identity</span>
+            <h2>Two living formats, <em>one quiet address.</em></h2>
+          </div>
+          <p class="sec-copy">High-intent buyers decide within seconds whether a developer feels institutional or improvised. This asymmetric layout pairs tower living with landscaped podium retail.</p>
+        </div>
+
+        <div class="arch-grid">
+          <article class="arch-card arch-card-lg">
+            <div class="arch-media">
+              <img src="./assets/monolith-residences.jpg" alt="Contemporary boutique residential apartment facade with warm evening balcony glow" />
+              <span class="arch-tag">TOWER A · CONCEPT</span>
+            </div>
+            <div class="arch-body">
+              <span class="mono-tag gold">01 / SKY RESIDENCES</span>
+              <h3>Low-density two-per-floor privacy</h3>
+              <p>Cross-ventilated corner plates with recessed bronze balconies, double-height arrival lobby, and acoustic double glazing separating residences from city traffic.</p>
+            </div>
+          </article>
+
+          <article class="arch-card">
+            <div class="arch-media">
+              <img src="./assets/monolith-club.jpg" alt="Modern commercial podium promenade and landscaped plaza at dusk" />
+              <span class="arch-tag">PODIUM · CONCEPT</span>
+            </div>
+            <div class="arch-body">
+              <span class="mono-tag gold">02 / CLUB &amp; PROMENADE</span>
+              <h3>Curated ground-plane arrival</h3>
+              <p>Dedicated resident lounge, wellness deck, EV bays, and boutique street-facing plaza—kept visually separate from residential elevator cores.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Floor-Plan Explorer -->
+    <section class="section section-elevated" id="floorplans">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Interactive Schematic</span>
+            <h2>Compare <em>floor-plate geometry.</em></h2>
+          </div>
+          <p class="sec-copy">Switch between 2, 3, and 4 BHK concepts to inspect area splits, orientation, and a live schematic blueprint—before asking visitors to download a heavy PDF.</p>
+        </div>
+
+        <div class="fp-tabs" role="tablist" aria-label="Floor plan types">
+          <button class="fp-tab active" data-plan="2bhk" type="button" role="tab" aria-selected="true">
+            <span class="fp-tab-kicker">EDITION A</span>
+            <strong>2 BHK Residence</strong>
+          </button>
+          <button class="fp-tab" data-plan="3bhk" type="button" role="tab" aria-selected="false">
+            <span class="fp-tab-kicker">EDITION B</span>
+            <strong>3 BHK Corner Suite</strong>
+          </button>
+          <button class="fp-tab" data-plan="4bhk" type="button" role="tab" aria-selected="false">
+            <span class="fp-tab-kicker">EDITION C</span>
+            <strong>4 BHK Sky Duplex</strong>
+          </button>
+        </div>
+
+        <div class="fp-stage">
+          <div class="fp-canvas-wrap">
+            <div class="fp-canvas-top">
+              <span class="mono-tag" id="fpCode">PLAN A-2B · ILLUSTRATIVE SVG</span>
+              <span class="mono-tag gold" id="fpFacing">EAST / PARK FACING</span>
+            </div>
+            <div class="fp-svg-box" id="fpSvgBox" aria-live="polite"></div>
+            <div class="fp-canvas-foot">
+              <span>Not to construction scale · Concept zoning diagram</span>
+              <span id="fpCompass">N ↑</span>
+            </div>
+          </div>
+
+          <div class="fp-details">
+            <span class="mono-tag gold" id="fpTag">URBAN SANCTUARY</span>
+            <h3 id="fpTitle">2 BHK Residence</h3>
+            <div class="fp-price" id="fpPrice">₹92 L* <span>indicative concept guide</span></div>
+            <p id="fpDesc"></p>
+            <div class="fp-specs" id="fpSpecs"></div>
+            <ul class="fp-list" id="fpList"></ul>
+            <a href="#inquire" class="btn btn-gold btn-block" id="fpCta">Request CAD Sheet &amp; Price List</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Plot Availability Matrix -->
+    <section class="section" id="plots">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Live Inventory UX</span>
+            <h2>Phase II <em>plot availability matrix.</em></h2>
+          </div>
+          <p class="sec-copy">Click any plot tile to inspect dimensions, facing, road width, and draft a pre-filled WhatsApp hold inquiry. Filters help buyers spot corner inventory instantly.</p>
+        </div>
+
+        <div class="plot-toolbar">
+          <div class="plot-filters" role="group" aria-label="Filter plots">
+            <button class="pf-btn active" data-filter="all" type="button">All (12)</button>
+            <button class="pf-btn" data-filter="available" type="button">Available</button>
+            <button class="pf-btn" data-filter="corner" type="button">Corner / Park</button>
+            <button class="pf-btn" data-filter="reserved" type="button">Reserved</button>
+          </div>
+          <div class="plot-legend">
+            <span><i class="lg-avail"></i>Available</span>
+            <span><i class="lg-corner"></i>Corner Premium</span>
+            <span><i class="lg-res"></i>Reserved</span>
+          </div>
+        </div>
+
+        <div class="plot-layout">
+          <div class="plot-grid-panel">
+            <div class="road-strip">18M PRIMARY BOULEVARD — ENTRY NORTH</div>
+            <div class="plot-grid" id="plotGrid"></div>
+            <div class="road-strip muted-strip">12M LANDSCAPED INTERNAL AVENUE</div>
+          </div>
+
+          <aside class="plot-inspector" id="plotInspector" aria-live="polite">
+            <div class="pi-photo">
+              <img src="./assets/monolith-plots.jpg" alt="Aerial view of planned residential plotted township with wide avenues and green pockets" />
+              <span class="pi-status" id="piStatus">AVAILABLE</span>
+            </div>
+            <div class="pi-body">
+              <span class="mono-tag gold" id="piCode">PLOT P-01 · ENCLAVE</span>
+              <h3 id="piTitle">East-Facing Corner Plot</h3>
+              <div class="pi-price" id="piPrice">₹64.5 L* <span>indicative sample rate</span></div>
+              <div class="pi-specs" id="piSpecs"></div>
+              <div class="pi-actions">
+                <a href="#inquire" class="btn btn-gold btn-block" id="piHoldBtn">Draft Hold Inquiry</a>
+                <button type="button" class="btn btn-outline btn-block" id="piCopyBtn">Copy WhatsApp Text</button>
+              </div>
+              <p class="pi-feedback" id="piFeedback" role="status"></p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Construction Milestone Timeline -->
+    <section class="section section-elevated" id="timeline">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">Execution Clarity</span>
+            <h2>Transparent <em>milestone roadmap.</em></h2>
+          </div>
+          <p class="sec-copy">Illustrative schedule demonstrating how real developers replace vague "coming soon" badges with auditable phase bars and timestamped progress photos.</p>
+        </div>
+
+        <div class="timeline-track">
+          <article class="tl-item done">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <span class="mono-tag gold">PHASE 01 · Q1 2026</span>
+            <h3>Soil Test &amp; Concept</h3>
+            <p>Geotechnical borehole reports, wind study, and schematic massing locked for review.</p>
+            <div class="tl-bar"><span style="width:100%"></span></div>
+            <small>Sample Status: Complete</small>
+          </article>
+
+          <article class="tl-item active">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <span class="mono-tag gold">PHASE 02 · Q3 2026</span>
+            <h3>Excavation &amp; Piling</h3>
+            <p>Retaining wall shoring, basement dewatering, and RCC raft foundation sequence.</p>
+            <div class="tl-bar"><span style="width:55%"></span></div>
+            <small>Sample Status: In Progress (55%)</small>
+          </article>
+
+          <article class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <span class="mono-tag">PHASE 03 · Q4 2027</span>
+            <h3>RCC Superstructure</h3>
+            <p>Slab cycle cadence every 14 days up to terrace deck and lift machine room.</p>
+            <div class="tl-bar"><span style="width:15%"></span></div>
+            <small>Sample Status: Scheduled</small>
+          </article>
+
+          <article class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <span class="mono-tag">PHASE 04 · Q4 2028</span>
+            <h3>Façade &amp; Finishing</h3>
+            <p>Bronze vertical louver installation, double glazing, lobby marble &amp; MEP testing.</p>
+            <div class="tl-bar"><span style="width:0%"></span></div>
+            <small>Sample Status: Planned</small>
+          </article>
+
+          <article class="tl-item">
+            <span class="tl-dot" aria-hidden="true"></span>
+            <span class="mono-tag">PHASE 05 · 2029*</span>
+            <h3>Handover &amp; OC</h3>
+            <p>Snag inspections, fire NOC, occupancy certification, and resident society onboarding.</p>
+            <div class="tl-bar"><span style="width:0%"></span></div>
+            <small>Sample Status: Target</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RERA / Compliance Strip -->
+    <section class="section compliance-section" id="compliance">
+      <div class="container">
+        <div class="compliance-card">
+          <div class="comp-left">
+            <span class="mono-tag gold">TRUST &amp; DISCLOSURE ARCHITECTURE</span>
+            <h3>Regulatory &amp; RERA Transparency Strip</h3>
+            <p>Fictional placeholder only — no real property is being offered here. On a live client launch, this slot displays the verified State RERA registration ID, scannable portal QR, approved layout PDF, and bank escrow account disclosures above the inquiry fold.</p>
+          </div>
+          <div class="comp-right">
+            <div class="comp-cell">
+              <span>RERA Registration</span>
+              <strong>PLACEHOLDER · NOT REAL</strong>
+            </div>
+            <div class="comp-cell">
+              <span>Sanctioning Authority</span>
+              <strong>Insert Local TCP / BDA</strong>
+            </div>
+            <div class="comp-cell">
+              <span>Escrow Verification</span>
+              <strong>70% Project Account Slot</strong>
+            </div>
+            <div class="comp-cell">
+              <span>QR Code Slot</span>
+              <strong>Direct Official Portal Link</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inquiry Form -->
+    <section class="section section-elevated" id="inquire">
+      <div class="container inquire-grid">
+        <div>
+          <span class="eyebrow">Conversion Engine</span>
+          <h2>Book a private <em>gallery walkthrough.</em></h2>
+          <p class="sec-copy">Select any floor plan or plot tile above to pre-fill this form. Generates a clean, validated inquiry ready to connect to WhatsApp, CRM webhooks, or Telegram alerts.</p>
+          <div class="inq-notes">
+            <div><span>Template Built By</span><strong>Vedant Tiwari · CivilSathi &amp; Studio</strong></div>
+            <div><span>Ideal Clients</span><strong>High-Rise Developers · Plotted Townships</strong></div>
+          </div>
+        </div>
+        <form class="inq-form" id="inqForm" novalidate>
+          <div class="inq-row">
+            <div class="field">
+              <label for="fName">Full Name *</label>
+              <input type="text" id="fName" class="input" placeholder="e.g. Rohan Mehta" required />
+            </div>
+            <div class="field">
+              <label for="fPhone">Phone / WhatsApp *</label>
+              <input type="tel" id="fPhone" class="input" placeholder="+91 98XXX XXXXX" required />
+            </div>
+          </div>
+          <div class="inq-row">
+            <div class="field">
+              <label for="fInterest">Selected Unit / Plot</label>
+              <input type="text" id="fInterest" class="input" value="2 BHK Residence" />
+            </div>
+            <div class="field">
+              <label for="fMode">Preferred Preview</label>
+              <select id="fMode" class="input">
+                <option value="On-site Lounge Visit">On-site Lounge Visit</option>
+                <option value="Video Walkthrough Call">Video Walkthrough Call</option>
+                <option value="Brochure &amp; Price Sheet">Brochure &amp; Price Sheet</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fNote">Notes (optional)</label>
+            <textarea id="fNote" class="input" rows="3" placeholder="Preferred floor band, investment horizon, or questions…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-block">Prepare Preview Inquiry</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>BHOOMI MONOLITH</strong>
+        <p>Fictional luxury high-rise &amp; plotted township concept demo crafted by Vedant Tiwari. Zero real inventory, pricing, or RERA claims represented.</p>
+      </div>
+      <span class="mono-tag muted">CONCEPT DEMO · 2026</span>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
